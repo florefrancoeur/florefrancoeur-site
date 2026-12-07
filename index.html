@@ -1,148 +1,353 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Me Flore Francoeur</title>
+<title>Flore Francoeur | Avocate consultante</title>
+
+<meta name="description" content="Flore Francoeur, avocate consultante à Montréal. Services de soutien juridique destinés aux avocats et aux cabinets d'avocats.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 
 <style>
 
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
+:root {
+  --black: #171717;
+  --green: #183c2e;
+  --grey: #777777;
+  --light: #e8e8e8;
+  --white: #ffffff;
+  --cream: #f7f7f5;
 }
 
-body{
-font-family:Montserrat,sans-serif;
-background:#FAFAF8;
-color:#31443F;
-line-height:1.6;
+* {
+  box-sizing: border-box;
 }
 
-section{
-padding:100px 10%;
+html {
+  scroll-behavior: smooth;
 }
 
-.logo{
-max-width:350px;
-margin-bottom:50px;
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--black);
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
 }
 
-.hero{
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:80px;
+a {
+  color: inherit;
+  text-decoration: none;
 }
 
-.hero-text{
-flex:1;
+a:hover {
+  opacity: 0.65;
 }
 
-.hero-image{
-flex:1;
+.container {
+  width: 88%;
+  max-width: 1250px;
+  margin: auto;
 }
 
-.hero-image img{
-width:100%;
-border-radius:0;
+/* HEADER */
+
+header {
+  background: white;
+  border-bottom: 1px solid var(--light);
 }
 
-h1{
-font-family:"DM Serif Display", serif;
-font-size:72px;
-font-weight:400;
-line-height:1.1;
-margin-bottom:30px;
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100px;
+  gap: 30px;
 }
 
-h2{
-font-family:"DM Serif Display", serif;
-font-size:54px;
-font-weight:400;
-margin-bottom:40px;
-text-align:center;
+.logo {
+  display: inline-flex;
+  align-items: center;
 }
 
-.subtitle{
-font-size:22px;
-margin-bottom:30px;
+.logo img {
+  display: block;
+  width: auto;
+  height: 65px;
+  max-width: 85px;
+  object-fit: contain;
 }
 
-ul{
-max-width:700px;
-margin:auto;
+nav {
+  display: flex;
+  align-items: center;
+  gap: 35px;
 }
 
-li{
-margin-bottom:15px;
-font-size:20px;
+nav a {
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
-.about{
-max-width:800px;
-margin:auto;
-text-align:center;
+/* ACCUEIL */
+
+.hero {
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 100px 20px;
 }
 
-.contact{
-display:flex;
-justify-content:center;
-align-items:center;
-gap:100px;
+.hero-content {
+  max-width: 780px;
 }
 
-.contact-left{
-flex:1;
+.small-title {
+  font-size: 10px;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 35px;
 }
 
-.contact-right{
-flex:1;
+.hero h1 {
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 300;
+  line-height: 1.35;
+  letter-spacing: -1.5px;
+  margin: 0 0 30px;
 }
 
-.button{
-display:inline-block;
-padding:15px 35px;
-background:#31443F;
-color:white;
-text-decoration:none;
-border-radius:999px;
-margin-top:30px;
+.hero p {
+  font-size: 13px;
+  color: var(--grey);
+  max-width: 480px;
+  margin: 0 auto 40px;
 }
 
-.banner{
-background:#31443F;
-color:white;
-padding:35px 10%;
-font-family:"DM Serif Display", serif;
-font-size:52px;
+.button {
+  display: inline-block;
+  border-bottom: 1px solid var(--green);
+  padding: 10px 0;
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 400;
+  color: var(--green);
 }
 
-@media(max-width:768px){
+/* SECTIONS */
 
-.hero,
-.contact{
-flex-direction:column;
+section {
+  padding: 110px 0;
 }
 
-h1{
-font-size:48px;
+.section-title {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 400;
+  margin-bottom: 60px;
 }
 
-h2{
-font-size:38px;
+.section-intro {
+  font-size: 13px;
+  color: var(--grey);
+  max-width: 600px;
+  margin-bottom: 65px;
 }
 
-.banner{
-font-size:32px;
+/* SERVICES */
+
+.services {
+  background: var(--cream);
 }
+
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+}
+
+.service {
+  border-top: 1px solid #cccccc;
+  padding-top: 25px;
+}
+
+.service-number {
+  font-size: 10px;
+  color: var(--grey);
+  margin-bottom: 25px;
+}
+
+.service h3 {
+  font-size: 21px;
+  font-weight: 300;
+  letter-spacing: -0.5px;
+  margin: 0 0 20px;
+}
+
+.service p {
+  color: var(--grey);
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+.service ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.service li {
+  padding: 13px 0;
+  border-bottom: 1px solid #dedede;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* À PROPOS */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  align-items: center;
+}
+
+.about-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.about-text h2 {
+  font-size: 27px;
+  font-weight: 300;
+  letter-spacing: -0.5px;
+  margin-bottom: 30px;
+}
+
+.about-text p {
+  font-size: 13px;
+  color: #555555;
+  margin-bottom: 20px;
+}
+
+/* CONTACT */
+
+.contact {
+  background: var(--cream);
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: clamp(27px, 4vw, 38px);
+  font-weight: 300;
+  letter-spacing: -1px;
+  margin: 0 0 30px;
+}
+
+.contact-description {
+  max-width: 500px;
+  margin: 0 auto 45px;
+  color: var(--grey);
+}
+
+.contact-details {
+  margin-bottom: 40px;
+}
+
+.contact-details p {
+  margin: 5px 0;
+  font-size: 12px;
+}
+
+.contact-name {
+  font-size: 13px;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+/* FOOTER */
+
+footer {
+  border-top: 1px solid var(--light);
+  padding: 35px 0;
+  font-size: 10px;
+  color: var(--grey);
+  letter-spacing: 0.5px;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+  .header-inner {
+    flex-direction: column;
+    padding: 25px 0;
+    gap: 25px;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    font-size: 9px;
+  }
+
+  .logo img {
+    height: 55px;
+    max-width: 75px;
+  }
+
+  .hero {
+    min-height: 500px;
+    padding: 90px 20px;
+  }
+
+  section {
+    padding: 75px 0;
+  }
+
+  .services-grid,
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .section-title {
+    margin-bottom: 40px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
 
 }
 
@@ -151,131 +356,311 @@ font-size:32px;
 
 <body>
 
-<section>
+<!-- HEADER -->
 
-<img src="logo.png" class="logo">
+<header>
 
-<div class="hero">
+<div class="container header-inner">
 
-<div class="hero-text">
+<a href="#accueil" class="logo" aria-label="Accueil">
+<img src="logo-f.png" alt="Logo F de Flore Francoeur">
+</a>
 
-<h1>À vos côtés, lorsque la charge de travail l'exige.</h1>
+<nav aria-label="Navigation principale">
 
-<p class="subtitle">
-• Soutien aux avocats et cabinets<br>
-• Mandats ponctuels ou récurrents<br>
-• Services à distance
-</p>
+<a href="#accueil">Accueil</a>
+<a href="#services">Services</a>
+<a href="#apropos">À propos</a>
+<a href="#contact">Contact</a>
 
-</div>
-
-<div class="hero-image">
-
-<img src="photo.jpeg">
+</nav>
 
 </div>
 
+</header>
+
+
+<main>
+
+<!-- ACCUEIL -->
+
+<section class="hero" id="accueil">
+
+<div class="hero-content">
+
+<div class="small-title">
+FLORE FRANCOEUR | AVOCATE CONSULTANTE
 </div>
 
-</section>
-
-<div class="banner">
-Faisons avancer vos dossiers.
-</div>
-
-<section>
-
-<h2>Services offerts</h2>
-
-<ul>
-
-<li>Rédaction et révision de procédures</li>
-
-<li>Consentements et homologations</li>
-
-<li>Correspondance juridique</li>
-
-<li>Recherche juridique et jurisprudentielle</li>
-
-<li>Analyse des divulgations financières</li>
-
-<li>Patrimoine familial, société d'acquêts et budgets</li>
-
-<li>Appels du rôle et suivi des dossiers</li>
-
-<li>Communications avec les clients</li>
-
-</ul>
-
-</section>
-
-<section class="about">
-
-<h2>À propos</h2>
+<h1>
+À vos côtés, lorsque la charge de travail l'exige.
+</h1>
 
 <p>
-
-<strong>Besoin de soutien juridique, ponctuel ou récurrent?</strong>
-
-<br><br>
-
-J'offre aux avocats et aux cabinets un soutien juridique flexible en droit de la famille, adapté à leurs besoins et à leur volume de travail.
-
-<br><br>
-
-Une ressource de confiance pour alléger votre charge de travail et contribuer à l'avancement de vos dossiers.
-
+Un soutien juridique adapté aux besoins des avocats
+et des cabinets d'avocats.
 </p>
 
-</section>
-
-<section>
-
-<div class="contact">
-
-<div class="contact-left">
-
-<h2 style="text-align:left;">
-Faisons avancer vos dossiers.
-</h2>
-
-<p>
-Pour discuter d'une collaboration.
-</p>
-
-<a class="button" href="mailto:flore@ffrancoeur.com">
-Écrivez-moi
+<a href="#services" class="button">
+Découvrir mes services
 </a>
 
 </div>
 
-<div class="contact-right">
+</section>
 
-<h3>Me Flore Francoeur</h3>
 
-<p>
-Avocate consultante en droit de la famille
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+<div class="container">
+
+<h2 class="section-title">
+MES SERVICES
+</h2>
+
+<p class="section-intro">
+Des services de consultation juridique adaptés
+à vos besoins, pour des mandats ponctuels ou récurrents.
 </p>
 
-<br>
+<div class="services-grid">
+
+
+<!-- DROIT DE LA FAMILLE -->
+
+<div class="service">
+
+<div class="service-number">
+01
+</div>
+
+<h3>
+Droit de la famille
+</h3>
 
 <p>
-flore@ffrancoeur.com
+Un soutien juridique fondé sur une expérience
+pratique en droit de la famille.
+</p>
+
+<ul>
+
+<li>
+Rédaction et révision de procédures judiciaires
+</li>
+
+<li>
+Rédaction de conventions et de projets d'entente
+</li>
+
+<li>
+Préparation des états du patrimoine familial et des budgets
+</li>
+
+<li>
+Préparation et organisation de dossiers
+</li>
+
+<li>
+Recherche juridique et jurisprudentielle
+</li>
+
+<li>
+Rédaction de correspondance juridique
+</li>
+
+<li>
+Appels du rôle
+</li>
+
+<li>
+Communications ponctuelles avec les clients
+par téléphone ou visioconférence
+</li>
+
+</ul>
+
+</div>
+
+
+<!-- AUTRES DOMAINES -->
+
+<div class="service">
+
+<div class="service-number">
+02
+</div>
+
+<h3>
+Autres domaines du droit
+</h3>
+
+<p>
+Un soutien juridique ponctuel pour répondre
+aux besoins de votre pratique, <em>notamment :</em>
+</p>
+
+<ul>
+
+<li>
+Recherche juridique et jurisprudentielle
+</li>
+
+<li>
+Rédaction et révision de procédures judiciaires
+</li>
+
+<li>
+Rédaction de correspondance juridique
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- À PROPOS -->
+
+<section id="apropos">
+
+<div class="container about-grid">
+
+<div class="about-photo">
+
+<img
+src="photo.jpeg"
+alt="Portrait professionnel de Flore Francoeur"
+loading="lazy"
+>
+
+</div>
+
+<div class="about-text">
+
+<div class="small-title">
+À PROPOS
+</div>
+
+<h2>
+Flore Francoeur
+</h2>
+
+<p>
+Avocate consultante ayant acquis une expérience
+pratique en droit de la famille, j'offre mes
+services aux avocats et aux cabinets d'avocats
+qui souhaitent déléguer certaines tâches juridiques.
 </p>
 
 <p>
-514-569-9638
+Mon approche repose sur la flexibilité,
+la rigueur et l'adaptation aux besoins
+propres à chaque mandat.
+</p>
+
+<p>
+Mon objectif est simple : vous permettre
+de déléguer certaines tâches en toute confiance
+et de faire avancer vos dossiers.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<div class="container">
+
+<div class="small-title">
+CONTACT
+</div>
+
+<h2>
+Faisons avancer vos dossiers.
+</h2>
+
+<p class="contact-description">
+Vous avez besoin de soutien pour un mandat
+ponctuel ou récurrent ?
+N'hésitez pas à communiquer avec moi
+pour discuter de vos besoins.
+</p>
+
+<div class="contact-details">
+
+<div class="contact-name">
+Flore Francoeur
+</div>
+
+<p>
+Avocate consultante
 </p>
 
 <p>
 Montréal, Québec
 </p>
 
+<p>
+<a href="tel:+15145699638">
+514-569-9638
+</a>
+</p>
+
+<p>
+<a href="mailto:flore@ffrancoeur.com">
+flore@ffrancoeur.com
+</a>
+</p>
+
 </div>
+
+<a href="mailto:flore@ffrancoeur.com" class="button">
+Écrivez-moi
+</a>
 
 </div>
 
 </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container footer-inner">
+
+<div>
+© <span id="year"></span> Flore Francoeur
+</div>
+
+<div>
+Avocate consultante | Montréal, Québec
+</div>
+
+</div>
+
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+new Date().getFullYear();
+</script>
 
 </body>
 </html>
