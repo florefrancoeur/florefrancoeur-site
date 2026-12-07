@@ -170,10 +170,16 @@ section {
 .section-intro {
   font-size: 13px;
   color: var(--grey);
-  max-width: 750px;
+  max-width: none;
   margin-bottom: 65px;
 }
 
+@media (min-width: 1100px) {
+  .section-intro {
+    white-space: nowrap;
+  }
+}
+  
 /* SERVICES */
 
 .services {
@@ -432,8 +438,7 @@ MES SERVICES
 </h2>
 
 <p class="section-intro">
-Des services de consultation juridique adaptés à vos besoins,<br>
-pour des mandats ponctuels ou récurrents.
+Des services de consultation juridique adaptés à vos besoins, pour des mandats ponctuels ou récurrents.
 </p>
 
 <div class="services-grid">
