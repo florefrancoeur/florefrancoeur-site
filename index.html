@@ -105,6 +105,42 @@ nav a {
  text-transform: uppercase;
 }
 
+/* LANGUAGE SWITCH */
+
+.language-switch {
+ display: flex;
+ align-items: center;
+ gap: 7px;
+ font-size: 10px;
+ letter-spacing: 1px;
+ white-space: nowrap;
+}
+
+.language-switch button {
+ border: none;
+ background: none;
+ padding: 0;
+ font-family: inherit;
+ font-size: 10px;
+ letter-spacing: 1px;
+ color: var(--grey);
+ cursor: pointer;
+}
+
+.language-switch button.active {
+ color: var(--green);
+ font-weight: 500;
+}
+
+.language-switch button:hover {
+ color: var(--green);
+}
+
+.language-switch button:focus-visible {
+ outline: 2px solid var(--green);
+ outline-offset: 4px;
+}
+
 /* ACCUEIL */
 
 .hero {
@@ -322,7 +358,7 @@ footer {
 
  nav {
  justify-content: center;
- gap: 20px;
+ gap: 12px 18px;
  flex-wrap: wrap;
  }
 
@@ -360,6 +396,20 @@ footer {
  gap: 8px;
  }
 
+ .section-intro {
+ white-space: normal;
+ }
+
+ .hero-content,
+ .about-text,
+ .service {
+ min-width: 0;
+ }
+
+ .service li {
+ overflow-wrap: break-word;
+ }
+
 }
 
 @media (max-width: 800px) {
@@ -385,10 +435,24 @@ footer {
 
 <nav aria-label="Navigation principale">
 
-<a href="#accueil">Accueil</a>
-<a href="#services">Services</a>
-<a href="#apropos">À propos</a>
-<a href="#contact">Contact</a>
+<a href="#accueil" data-i18n="navHome">Accueil</a>
+<a href="#services" data-i18n="navServices">Services</a>
+<a href="#apropos" data-i18n="navAbout">À propos</a>
+<a href="#contact" data-i18n="navContact">Contact</a>
+
+<div class="language-switch" aria-label="Language selection">
+
+<button type="button" id="fr-btn" class="active" aria-pressed="true">
+FR
+</button>
+
+<span aria-hidden="true">|</span>
+
+<button type="button" id="en-btn" aria-pressed="false">
+EN
+</button>
+
+</div>
 
 </nav>
 
@@ -405,21 +469,21 @@ footer {
 
 <div class="hero-content">
 
-<div class="small-title">
+<div class="small-title" data-i18n="heroLabel">
 FLORE FRANCOEUR | AVOCATE CONSULTANTE
 </div>
 
-<h1>
+<h1 data-i18n="heroTitle">
 À vos côtés, lorsque la charge<br class="desktop-break">
 de travail l'exige.
 </h1>
 
-<p>
+<p data-i18n="heroDescription">
 Un soutien juridique adapté aux besoins des avocats
 et des cabinets d'avocats.
 </p>
 
-<a href="#services" class="button">
+<a href="#services" class="button" data-i18n="discover">
 Découvrir mes services
 </a>
 
@@ -434,11 +498,11 @@ Découvrir mes services
 
 <div class="container">
 
-<h2 class="section-title">
+<h2 class="section-title" data-i18n="servicesTitle">
 MES SERVICES
 </h2>
 
-<p class="section-intro">
+<p class="section-intro" data-i18n="servicesIntro">
 Des services de consultation juridique adaptés à vos besoins, pour des mandats ponctuels ou récurrents.
 </p>
 
@@ -453,46 +517,46 @@ Des services de consultation juridique adaptés à vos besoins, pour des mandats
 01
 </div>
 
-<h3>
+<h3 data-i18n="familyTitle">
 Droit de la famille
 </h3>
 
-<p>
+<p data-i18n="familyDescription">
 Un soutien juridique fondé sur une expérience
 pratique en droit de la famille.
 </p>
 
 <ul>
 
-<li>
+<li data-i18n="family1">
 Rédaction et révision de procédures judiciaires
 </li>
 
-<li>
+<li data-i18n="family2">
 Rédaction de conventions et de projets d'entente
 </li>
 
-<li>
-Préparation des états du patrimoine familial et des budgets
+<li data-i18n="family3">
+Préparation des états du patrimoine familial, des états de la société d'acquêts, des formulaires III et des bilans
 </li>
 
-<li>
+<li data-i18n="family4">
 Analyse et suivi des divulgations financières
 </li>
 
-<li>
+<li data-i18n="family5">
 Recherche juridique et jurisprudentielle
 </li>
 
-<li>
+<li data-i18n="family6">
 Rédaction de correspondance juridique
 </li>
 
-<li>
+<li data-i18n="family7">
 Appels du rôle
 </li>
 
-<li>
+<li data-i18n="family8">
 Communications ponctuelles avec les clients
 par téléphone ou visioconférence
 </li>
@@ -510,26 +574,26 @@ par téléphone ou visioconférence
 02
 </div>
 
-<h3>
+<h3 data-i18n="otherTitle">
 Autres domaines du droit
 </h3>
 
-<p>
+<p data-i18n="otherDescription">
 Un soutien juridique ponctuel pour répondre
 aux besoins de votre pratique, <em>notamment :</em>
 </p>
 
 <ul>
 
-<li>
+<li data-i18n="other1">
 Recherche juridique et jurisprudentielle
 </li>
 
-<li>
+<li data-i18n="other2">
 Rédaction et révision de procédures judiciaires
 </li>
 
-<li>
+<li data-i18n="other3">
 Rédaction de correspondance juridique
 </li>
 
@@ -561,7 +625,7 @@ loading="lazy">
 
 <div class="about-text">
 
-<div class="small-title">
+<div class="small-title" data-i18n="aboutLabel">
 À PROPOS
 </div>
 
@@ -569,20 +633,20 @@ loading="lazy">
 Flore Francoeur
 </h2>
 
-<p>
+<p data-i18n="about1">
 Avocate consultante ayant acquis une expérience
 pratique en droit de la famille, j'offre mes
 services aux avocats et aux cabinets d'avocats
 qui souhaitent déléguer certaines tâches juridiques.
 </p>
 
-<p>
+<p data-i18n="about2">
 Mon approche repose sur la flexibilité,
 la rigueur et l'adaptation aux besoins
 propres à chaque mandat.
 </p>
 
-<p>
+<p data-i18n="about3">
 Mon objectif est simple : vous permettre
 de déléguer certaines tâches en toute confiance
 et de faire avancer vos dossiers.
@@ -605,11 +669,11 @@ et de faire avancer vos dossiers.
 CONTACT
 </div>
 
-<h2>
+<h2 data-i18n="contactTitle">
 Faisons avancer vos dossiers.
 </h2>
 
-<p class="contact-description">
+<p class="contact-description" data-i18n="contactDescription">
 Vous avez besoin de soutien pour un mandat
 ponctuel ou récurrent ?<br>
 N'hésitez pas à communiquer avec moi
@@ -622,11 +686,11 @@ pour discuter de vos besoins.
 Flore Francoeur
 </div>
 
-<p>
+<p data-i18n="jobTitle">
 Avocate consultante
 </p>
 
-<p>
+<p data-i18n="location">
 Montréal, Québec
 </p>
 
@@ -644,7 +708,7 @@ flore@ffrancoeur.com
 
 </div>
 
-<a href="mailto:flore@ffrancoeur.com" class="button">
+<a href="mailto:flore@ffrancoeur.com" class="button" data-i18n="writeMe">
 Écrivez-moi
 </a>
 
@@ -665,7 +729,7 @@ flore@ffrancoeur.com
 © <span id="year"></span> Flore Francoeur
 </div>
 
-<div>
+<div data-i18n="footerLocation">
 Avocate consultante | Montréal, Québec
 </div>
 
@@ -673,9 +737,215 @@ Avocate consultante | Montréal, Québec
 
 </footer>
 
+
 <script>
+
+/* ANNÉE AUTOMATIQUE */
+
 document.getElementById("year").textContent =
 new Date().getFullYear();
+
+
+/* TRADUCTIONS */
+
+const translations = {
+
+fr: {
+
+navHome: "Accueil",
+navServices: "Services",
+navAbout: "À propos",
+navContact: "Contact",
+
+heroLabel: "FLORE FRANCOEUR | AVOCATE CONSULTANTE",
+
+heroTitle: "À vos côtés, lorsque la charge<br class='desktop-break'>de travail l'exige.",
+
+heroDescription: "Un soutien juridique adapté aux besoins des avocats et des cabinets d'avocats.",
+
+discover: "Découvrir mes services",
+
+servicesTitle: "MES SERVICES",
+
+servicesIntro: "Des services de consultation juridique adaptés à vos besoins, pour des mandats ponctuels ou récurrents.",
+
+familyTitle: "Droit de la famille",
+
+familyDescription: "Un soutien juridique fondé sur une expérience pratique en droit de la famille.",
+
+family1: "Rédaction et révision de procédures judiciaires",
+family2: "Rédaction de conventions et de projets d'entente",
+family3: "Préparation des états du patrimoine familial, des états de la société d'acquêts, des formulaires III et des bilans",
+family4: "Analyse et suivi des divulgations financières",
+family5: "Recherche juridique et jurisprudentielle",
+family6: "Rédaction de correspondance juridique",
+family7: "Appels du rôle",
+family8: "Communications ponctuelles avec les clients par téléphone ou visioconférence",
+
+otherTitle: "Autres domaines du droit",
+
+otherDescription: "Un soutien juridique ponctuel pour répondre aux besoins de votre pratique, <em>notamment :</em>",
+
+other1: "Recherche juridique et jurisprudentielle",
+other2: "Rédaction et révision de procédures judiciaires",
+other3: "Rédaction de correspondance juridique",
+
+aboutLabel: "À PROPOS",
+
+about1: "Avocate consultante ayant acquis une expérience pratique en droit de la famille, j'offre mes services aux avocats et aux cabinets d'avocats qui souhaitent déléguer certaines tâches juridiques.",
+
+about2: "Mon approche repose sur la flexibilité, la rigueur et l'adaptation aux besoins propres à chaque mandat.",
+
+about3: "Mon objectif est simple : vous permettre de déléguer certaines tâches en toute confiance et de faire avancer vos dossiers.",
+
+contactTitle: "Faisons avancer vos dossiers.",
+
+contactDescription: "Vous avez besoin de soutien pour un mandat ponctuel ou récurrent ?<br>N'hésitez pas à communiquer avec moi pour discuter de vos besoins.",
+
+jobTitle: "Avocate consultante",
+
+location: "Montréal, Québec",
+
+writeMe: "Écrivez-moi",
+
+footerLocation: "Avocate consultante | Montréal, Québec"
+
+},
+
+en: {
+
+navHome: "Home",
+navServices: "Services",
+navAbout: "About",
+navContact: "Contact",
+
+heroLabel: "FLORE FRANCOEUR | CONSULTING LAWYER",
+
+heroTitle: "By your side when your<br class='desktop-break'>workload demands it.",
+
+heroDescription: "Legal support tailored to the needs of lawyers and law firms.",
+
+discover: "Explore my services",
+
+servicesTitle: "MY SERVICES",
+
+servicesIntro: "Legal consulting services tailored to your needs, for one-time or ongoing mandates.",
+
+familyTitle: "Family Law",
+
+familyDescription: "Legal support backed by practical experience in family law.",
+
+family1: "Drafting and reviewing court proceedings",
+family2: "Drafting agreements and proposed settlements",
+family3: "Preparation of statements of family patrimony, statements of partnership of acquests, Form IIIs and balance sheets",
+family4: "Reviewing and following up on financial disclosures",
+family5: "Legal research and case law analysis",
+family6: "Drafting legal correspondence",
+family7: "Court roll calls",
+family8: "Occasional client communications by telephone or videoconference",
+
+otherTitle: "Other Areas of Law",
+
+otherDescription: "Legal support to meet the needs of your practice, <em>including:</em>",
+
+other1: "Legal research and case law analysis",
+other2: "Drafting and reviewing court proceedings",
+other3: "Drafting legal correspondence",
+
+aboutLabel: "ABOUT",
+
+about1: "As a consulting lawyer with practical experience in family law, I provide services to lawyers and law firms seeking to delegate certain legal tasks.",
+
+about2: "My approach is based on flexibility, diligence and adapting to the specific needs of each mandate.",
+
+about3: "My goal is simple: to help you delegate certain tasks with confidence and keep your files moving forward.",
+
+contactTitle: "Let's move your files forward.",
+
+contactDescription: "Need support with a one-time or ongoing mandate?<br>Feel free to contact me to discuss your needs.",
+
+jobTitle: "Consulting Lawyer",
+
+location: "Montreal, Quebec",
+
+writeMe: "Get in touch",
+
+footerLocation: "Consulting Lawyer | Montreal, Quebec"
+
+}
+
+};
+
+
+/* CHANGEMENT DE LANGUE */
+
+function setLanguage(lang) {
+
+ if (!translations[lang]) {
+  lang = "fr";
+ }
+
+ document.documentElement.lang = lang;
+
+ document.querySelectorAll("[data-i18n]").forEach(element => {
+
+  const key = element.getAttribute("data-i18n");
+
+  if (translations[lang][key] !== undefined) {
+   element.innerHTML = translations[lang][key];
+  }
+
+ });
+
+ document.getElementById("fr-btn").classList.toggle("active", lang === "fr");
+ document.getElementById("en-btn").classList.toggle("active", lang === "en");
+
+ document.getElementById("fr-btn").setAttribute("aria-pressed", String(lang === "fr"));
+ document.getElementById("en-btn").setAttribute("aria-pressed", String(lang === "en"));
+
+ document.title = lang === "fr"
+  ? "Flore Francoeur | Avocate consultante"
+  : "Flore Francoeur | Consulting Lawyer";
+
+ const description = document.querySelector('meta[name="description"]');
+
+ description.setAttribute("content", lang === "fr"
+  ? "Flore Francoeur, avocate consultante à Montréal. Services de soutien juridique destinés aux avocats et aux cabinets d'avocats."
+  : "Flore Francoeur, consulting lawyer in Montreal. Legal support services for lawyers and law firms."
+ );
+
+ try {
+  localStorage.setItem("preferredLanguage", lang);
+ } catch (error) {
+  // Le site fonctionne même si le stockage est désactivé.
+ }
+
+}
+
+
+/* BOUTONS FR ET EN */
+
+document.getElementById("fr-btn").addEventListener("click", function() {
+ setLanguage("fr");
+});
+
+document.getElementById("en-btn").addEventListener("click", function() {
+ setLanguage("en");
+});
+
+
+/* LANGUE AU CHARGEMENT */
+
+let savedLanguage = "fr";
+
+try {
+ savedLanguage = localStorage.getItem("preferredLanguage") || "fr";
+} catch (error) {
+ savedLanguage = "fr";
+}
+
+setLanguage(savedLanguage);
+
 </script>
 
 </body>
